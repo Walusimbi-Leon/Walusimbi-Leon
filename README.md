@@ -1,7 +1,14 @@
 <div align="center">
 
 # Walusimbi Leon
-### Founder & Chief Executive Officer — SGSS Org
+
+### Author, Systems Architect & Founder — SGSS Org
+
+<p align="center">
+  <a href="https://youbooks.walusimbileon1.workers.dev/"><img src="https://img.shields.io/badge/Read%20on%20YouBooks-youbooks.walusimbileon1.workers.dev-9a3412?style=for-the-badge&logo=bookstack" alt="YouBooks" /></a>
+  <a href="https://www.amazon.com/author/walusimbileon"><img src="https://img.shields.io/badge/Amazon%20Author-Walusimbi%20Leon-ff9900?style=for-the-badge&logo=amazon" alt="Amazon Author Page" /></a>
+  <a href="https://www.youtube.com/@sgss-1"><img src="https://img.shields.io/badge/YouTube%20Audiobooks-%40sgss--1-ef4444?style=for-the-badge&logo=youtube" alt="YouTube Audiobooks" /></a>
+</p>
 
 <p align="center">
   <a href="https://walusimbi-leon-portifolio.pages.dev"><img src="https://img.shields.io/badge/Executive%20Portfolio-walusimbi--leon--portifolio.pages.dev-4f46e5?style=for-the-badge&logo=safari" alt="Executive Portfolio" /></a>
@@ -20,11 +27,62 @@
 
 ---
 
+## 📚 About the Books Walusimbi Leon Writes
+
+Walusimbi Leon's vision for books is simple: **to create more than enough good books for people to read across many different genres**. From **motivational biographies** that inspire readers to **fictional works, thrillers, comedy, and drama**, his goal is to make sure someone can wake up every day expecting a fresh book that opens their eyes and shows them something new.
+
+With the help of AI tools — ranging from simple prompt-generation models to **agentic AI systems** — Walusimbi Leon produces enjoyable, fun, and joyous books that readers love and laugh about.
+
+> **On Writing with AI:** Although Walusimbi Leon has received some criticism for using AI to help write books, his perspective is straightforward: AI should not be viewed as a bad thing. If an AI agent can help produce a fun book that the majority of people enjoy, why not use it? AI does not invent the ideas for which books to create — **Walusimbi Leon is the mastermind**, and AI is simply the tool he uses to bring a large volume of ideas to life. That way, readers never have to read the same book over and over; someone can finish one book this week, pick up another the next, and enjoy every single one.
+
+---
+
+### 📖 Read Full Books Online on YouBooks
+
+Explore **YouBooks** — our editorial web reading platform where you can read the full text of Walusimbi Leon's books, including titles published as audiobooks on YouTube, with clean archival typography, highlights, notes, full-text search, and read-aloud support:
+
+- 🌐 **YouBooks Web Reader**: [https://youbooks.walusimbileon1.workers.dev/](https://youbooks.walusimbileon1.workers.dev/)
+- Featured titles available on YouBooks: *The Distance Between Summers*, *The Hands On*, *The Joke of Gods*, *The Last of You*, and *The Life of Jeffrey Preston Bezos*.
+
+---
+
+### 🛒 Published on Amazon
+
+| Title | Genre | Highlights | Amazon Link |
+|:---|:---|:---|:---|
+| **The Architect's Labyrinth** | Interactive Thriller | Choice-driven suspense where every chapter asks you to choose your move before the hero does. | [Buy / Read on Amazon](https://www.amazon.com/dp/B0HRS67BV8) |
+| **The Life of Jeffrey Preston Bezos** | Motivational Biography | Traces Jeffrey Preston Bezos from early technical curiosity and Miami Palmetto through Wall Street, Amazon, Prime, AWS, and Blue Origin. | [Buy / Read on Amazon](https://www.amazon.com/dp/B0HV516HSG) |
+
+- 🛍️ **Amazon Author Page**: [https://www.amazon.com/author/walusimbileon](https://www.amazon.com/author/walusimbileon)
+
+---
+
+### 🎧 Audiobooks on YouTube ([@sgss-1](https://www.youtube.com/@sgss-1))
+
+Listen to full-length narrated audiobooks with synchronized on-screen text on YouTube, or read the companion text versions on **[YouBooks](https://youbooks.walusimbileon1.workers.dev/)**:
+
+| Audiobook Title | Genre | Watch / Listen on YouTube | Companion Text |
+|:---|:---|:---|:---|
+| **The Hands On** | Techno-Thriller | [Part 1](https://www.youtube.com/watch?v=OOnmKbLKCho) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Joke of Gods** | Sci-Fi Comedy & Satire | [Part 1](https://www.youtube.com/watch?v=aIWeCxtZ4Tg) · [Part 2](https://www.youtube.com/watch?v=hTS8rd-0_qA) · [Part 3](https://www.youtube.com/watch?v=eUkfkQ82JiI) · [Part 4](https://www.youtube.com/watch?v=CZF4TTzg2Wk) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Distance Between Summers** | Literary & Contemporary Fiction | [Part 1](https://www.youtube.com/watch?v=60XDRM-0ZrQ) · [Part 2](https://www.youtube.com/watch?v=-JvcmU-46pU) · [Part 3](https://www.youtube.com/watch?v=nDQCrS7xDCw) · [Part 4](https://www.youtube.com/watch?v=gjH9tw3-eTo) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+
+- 📺 **Full Channel**: [https://www.youtube.com/@sgss-1](https://www.youtube.com/@sgss-1)
+
+---
+
+### 🗂️ More Books by Walusimbi Leon
+
+Alongside his Amazon and YouTube releases, Walusimbi Leon has authored a growing multi-genre catalog spanning biographies and fiction:
+
+- **Motivational & Historical Biographies**: *The Life of Jeffrey Preston Bezos*, *The Life of Bill Gates*, *The Life of Vladimir Vladimirovich Putin*, *The Life of PewDiePie*, *The Life of Kai Cenat*, *The Life of Adolf Hitler*
+- **Fiction, Thrillers & Humor**: *The Architect's Labyrinth*, *The Hands On*, *The Joke of Gods*, *The Distance Between Summers*, *The Last of You*, *The Obsidian Gambit*, *The Labyrinth of Mirrors*, *The Continental Hoax*, *Oceans Between Us*, *White Nights, Amber Light*, *Where Monsoon Meets the Snow*, *Two Pigeons*, *The Long Distance*, *My Little Attachment*
+
+---
+
 ### 🏛 About Me & SGSS Org
 
-I am a systems architect, software engineer, and the **Founder & Chief Executive Officer of SGSS Org**. 
-
-**SGSS Org** serves as the parent company and operational umbrella for our entire software ecosystem. We architect high-concurrency serverless microservices, viral Discord gaming bots, 24/7 web radio streaming networks, and financial checkout systems deployed across **3 enterprise Cloudflare accounts**.
+I am a systems architect, software engineer, and the **Founder & Chief Executive Officer of SGSS Org**. **SGSS Org** serves as the parent company and operational umbrella for our entire software ecosystem. We architect high-concurrency serverless microservices, viral Discord gaming bots, 24/7 web radio streaming networks, digital reading platforms, and financial checkout systems deployed across **3 enterprise Cloudflare accounts**.
 
 Our platform currently serves **over 480,000 monthly edge invocations** across **22 production deployments** with a verified **100.00% zero-downtime reliability** record, operating on Cloudflare's global edge network spanning 330+ locations worldwide.
 
@@ -38,6 +96,7 @@ Every service below is built, maintained, and operated under SGSS Org. Click any
 
 | Service Name | Description | Runtime | Invocations / Status | Live Endpoint |
 |:---|:---|:---:|:---:|:---|
+| **YouBooks** | Editorial web book reading platform for reading EPUB, MOBI, AZW3, FB2, CBZ, PDF, and companion audiobook texts. | Cloudflare Worker | Live | [youbooks.walusimbileon1.workers.dev](https://youbooks.walusimbileon1.workers.dev/) |
 | **Executive Portfolio** | Official founder portfolio highlighting leadership bio, fleet architecture, and direct contact. | Cloudflare Pages | Live | [walusimbi-leon-portifolio.pages.dev](https://walusimbi-leon-portifolio.pages.dev) |
 | **SGSS Statistics** | Central real-time telemetry console monitoring 480k+ requests, surge alerts, and multi-account fleet distribution. | Cloudflare Pages | 480k+ Monitored | [sgss-statistics.pages.dev](https://sgss-statistics.pages.dev) |
 | **Donate to SGSS** | Automated payment & infrastructure support gateway integrated with Paystack 3D-Secure 2.0 checkout. | Cloudflare Pages | Active Gateway | [donate-to-sgss.pages.dev](https://donate-to-sgss.pages.dev) |
@@ -91,6 +150,8 @@ We practice open telemetry. Anyone can inspect our live edge traffic, 31-day inv
 I welcome conversations regarding partnerships, institutional sponsorships, open-source collaboration, or community integrations:
 
 - 🌐 **Executive Portfolio**: [https://walusimbi-leon-portifolio.pages.dev](https://walusimbi-leon-portifolio.pages.dev)
+- 📚 **YouBooks Reading Platform**: [https://youbooks.walusimbileon1.workers.dev/](https://youbooks.walusimbileon1.workers.dev/)
+- 📺 **YouTube Audiobooks**: [https://www.youtube.com/@sgss-1](https://www.youtube.com/@sgss-1)
 - 📧 **Direct Email**: [walusimbileon1@gmail.com](mailto:walusimbileon1@gmail.com)
 - 💖 **Support Our Free Services**: [https://donate-to-sgss.pages.dev](https://donate-to-sgss.pages.dev)
 - 🐙 **GitHub Organization / Repos**: [@Walusimbi-Leon](https://github.com/Walusimbi-Leon)
