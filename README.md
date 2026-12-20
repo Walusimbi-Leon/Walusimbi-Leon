@@ -80,6 +80,23 @@ Alongside his Amazon and YouTube releases, Walusimbi Leon has authored a growing
 
 ---
 
+## 📱 Android Apps
+
+All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built to work **100% offline** with no tracking or bloat. Only these three fully built and released apps are listed here—download their APKs directly from GitHub Releases:
+
+| App | What It Does | Download & Releases |
+|:---|:---|:---|
+| **[Songs player](https://github.com/Walusimbi-Leon/Songs-player)** | A lightweight, **free**, ad-free offline Android music player built for uninterrupted listening. Includes a built-in equalizer, sleep timer, playlist management (create, import, export), shuffle/repeat queues, customizable themes and widgets, and headphone/status-bar controls—with zero tracking or ads. | [Download APK (10.74 MB)](https://github.com/Walusimbi-Leon/Songs-player/releases/download/Version-2026.12.20/Songs-player-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/Songs-player/releases) |
+| **[SGSS Voice Recorder](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder)** | A lightweight, **free**, ad-free, open-source offline Android voice recorder for capturing memos, lectures, meetings, and music ideas. Supports customizable formats (`m4a`, `mp3`, `ogg`), bitrates, and sample rates, a real-time sound volume visualizer, custom filename patterns, dark mode, themes, and quick-recording home screen widgets—without intrusive popups or tracking. | [Download APK (7.02 MB)](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder/releases/download/Version-2026.12.20/SGSS-Voice-Recorder-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder/releases) |
+| **[SGSS File Manager](https://github.com/Walusimbi-Leon/SGSS-File-Manager)** | A fast, **free**, secure, and fully customizable offline Android file manager. Features quick folder navigation, search and sorting, file/folder compression and extraction, a built-in storage analysis tool, root/SD card/USB OTG support, a lightweight text/document editor, desktop shortcuts, and password/pattern/fingerprint locks for private files or the entire app. | [Download APK (9.51 MB)](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases/download/Version-2026.12.20/SGSS-File-Manager-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases) |
+
+> **Direct App Highlights:**
+> - **Songs player** — Take your music library anywhere offline with zero ads, a smooth battery-friendly engine, equalizer presets, sleep timer, and full playlist controls.
+> - **SGSS Voice Recorder** — Record crystal-clear audio privately on your device with live waveform/volume visualization, flexible audio formats, and one-tap home screen widgets.
+> - **SGSS File Manager** — Organize, analyze, compress, and lock files across internal storage, SD cards, and USB OTG drives with complete offline privacy.
+
+---
+
 ### 🏛 About Me & SGSS Org
 
 I am a systems architect, software engineer, and the **Founder & Chief Executive Officer of SGSS Org**. **SGSS Org** serves as the parent company and operational umbrella for our entire software ecosystem. We architect high-concurrency serverless microservices, viral Discord gaming bots, 24/7 web radio streaming networks, digital reading platforms, and financial checkout systems deployed across **3 enterprise Cloudflare accounts**.
