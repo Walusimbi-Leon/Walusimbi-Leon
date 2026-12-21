@@ -63,9 +63,11 @@ Listen to full-length narrated audiobooks with synchronized on-screen text on Yo
 
 | Audiobook Title | Genre | Watch / Listen on YouTube | Companion Text |
 |:---|:---|:---|:---|
-| **The Hands On** | Techno-Thriller | [Part 1](https://www.youtube.com/watch?v=OOnmKbLKCho) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
-| **The Joke of Gods** | Sci-Fi Comedy & Satire | [Part 1](https://www.youtube.com/watch?v=aIWeCxtZ4Tg) · [Part 2](https://www.youtube.com/watch?v=hTS8rd-0_qA) · [Part 3](https://www.youtube.com/watch?v=eUkfkQ82JiI) · [Part 4](https://www.youtube.com/watch?v=CZF4TTzg2Wk) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
-| **The Distance Between Summers** | Literary & Contemporary Fiction | [Part 1](https://www.youtube.com/watch?v=60XDRM-0ZrQ) · [Part 2](https://www.youtube.com/watch?v=-JvcmU-46pU) · [Part 3](https://www.youtube.com/watch?v=nDQCrS7xDCw) · [Part 4](https://www.youtube.com/watch?v=gjH9tw3-eTo) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Life of Adolf Hitler** | Historical Biography | [Part 1](https://www.youtube.com/watch?v=YJ3UQ8Fy5ys) · [Playlist](https://www.youtube.com/playlist?list=PLbjN5RGNEqxw) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Last of You** | Contemporary Drama | [Part 1](https://www.youtube.com/watch?v=7vcxi5QaSbI) · [Part 2](https://www.youtube.com/watch?v=EGec0Vrrqjw) · [Part 3](https://www.youtube.com/watch?v=pk6hERGn8eA) · [Part 4](https://www.youtube.com/watch?v=pPWFXXnB7yk) · [Playlist](https://www.youtube.com/playlist?list=PLTIftnpSjz_0) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Hands On** | Techno-Thriller | [Part 1](https://www.youtube.com/watch?v=OOnmKbLKCho) · [Part 2](https://www.youtube.com/watch?v=Qsob2Bm1B90) · [Part 3](https://www.youtube.com/watch?v=Y314Bw9RDBs) · [Part 4](https://www.youtube.com/watch?v=SFBLa6MRhdw) · [Playlist](https://www.youtube.com/playlist?list=PLRuCTvgGF_L4) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Joke of Gods** | Sci-Fi Comedy & Satire | [Part 1](https://www.youtube.com/watch?v=aIWeCxtZ4Tg) · [Part 2](https://www.youtube.com/watch?v=hTS8rd-0_qA) · [Part 3](https://www.youtube.com/watch?v=eUkfkQ82JiI) · [Part 4](https://www.youtube.com/watch?v=CZF4TTzg2Wk) · [Playlist](https://www.youtube.com/playlist?list=PLfcygLiScGK0) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
+| **The Distance Between Summers** | Literary & Contemporary Fiction | [Part 1](https://www.youtube.com/watch?v=60XDRM-0ZrQ) · [Part 2](https://www.youtube.com/watch?v=-JvcmU-46pU) · [Part 3](https://www.youtube.com/watch?v=nDQCrS7xDCw) · [Part 4](https://www.youtube.com/watch?v=gjH9tw3-eTo) · [Playlist](https://www.youtube.com/playlist?list=PLQ4I1p8H563Y) | [Read on YouBooks](https://youbooks.walusimbileon1.workers.dev/) |
 
 - 📺 **Full Channel**: [https://www.youtube.com/@sgss-1](https://www.youtube.com/@sgss-1)
 
@@ -77,6 +79,25 @@ Alongside his Amazon and YouTube releases, Walusimbi Leon has authored a growing
 
 - **Motivational & Historical Biographies**: *The Life of Jeffrey Preston Bezos*, *The Life of Bill Gates*, *The Life of Vladimir Vladimirovich Putin*, *The Life of PewDiePie*, *The Life of Kai Cenat*, *The Life of Adolf Hitler*
 - **Fiction, Thrillers & Humor**: *The Architect's Labyrinth*, *The Hands On*, *The Joke of Gods*, *The Distance Between Summers*, *The Last of You*, *The Obsidian Gambit*, *The Labyrinth of Mirrors*, *The Continental Hoax*, *Oceans Between Us*, *White Nights, Amber Light*, *Where Monsoon Meets the Snow*, *Two Pigeons*, *The Long Distance*, *My Little Attachment*
+
+---
+
+## 📱 Android Apps
+
+All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built to work **100% offline** with no tracking or bloat. Only these four fully built and released apps are listed here—download their APKs directly from GitHub Releases:
+
+| App | What It Does | Download & Releases |
+|:---|:---|:---|
+| **[Songs player](https://github.com/Walusimbi-Leon/Songs-player)** | A lightweight, **free**, ad-free offline Android music player built for uninterrupted listening. Includes a built-in equalizer, sleep timer, playlist management (create, import, export), shuffle/repeat queues, customizable themes and widgets, and headphone/status-bar controls—with zero tracking or ads. | [Download APK (10.74 MB)](https://github.com/Walusimbi-Leon/Songs-player/releases/download/Version-2026.12.20/Songs-player-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/Songs-player/releases) |
+| **[SGSS Voice Recorder](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder)** | A lightweight, **free**, ad-free, open-source offline Android voice recorder for capturing memos, lectures, meetings, and music ideas. Supports customizable formats (`m4a`, `mp3`, `ogg`), bitrates, and sample rates, a real-time sound volume visualizer, custom filename patterns, dark mode, themes, and quick-recording home screen widgets—without intrusive popups or tracking. | [Download APK (7.02 MB)](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder/releases/download/Version-2026.12.20/SGSS-Voice-Recorder-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Voice-Recorder/releases) |
+| **[SGSS File Manager](https://github.com/Walusimbi-Leon/SGSS-File-Manager)** | A fast, **free**, secure, and fully customizable offline Android file manager. Features quick folder navigation, search and sorting, file/folder compression and extraction, a built-in storage analysis tool, root/SD card/USB OTG support, a lightweight text/document editor, desktop shortcuts, and password/pattern/fingerprint locks for private files or the entire app. | [Download APK (9.51 MB)](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases/download/Version-2026.12.20/SGSS-File-Manager-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases) |
+| **[SGSS Video Player](https://github.com/Walusimbi-Leon/SGSS-Video-Player)** | A stripped-down, lightweight, **free**, **100% offline** Android & Chromebook video player powered by **LibVLC** with zero `INTERNET` permission. Plays MP4, MKV, AVI, MOV, FLV, WMV, WEBM, HEVC/H.265, AC3, and DTS locally or directly from SD cards, USB drives, and removable storage, with Videos/Folders/Drives views, auto-resume, swipe gestures (brightness, volume, seek), subtitle support (`.srt`/`.ass`/`.ssa`/`.vtt`), speed controls (`0.5x`–`2.0x`), and Picture-in-Picture. | [arm64-v8a (25.59 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-arm64-v8a.apk) · [armeabi-v7a (22.06 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-armeabi-v7a.apk) · [x86_64 (27.22 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-x86_64.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases) |
+
+> **Direct App Highlights:**
+> - **Songs player** — Take your music library anywhere offline with zero ads, a smooth battery-friendly engine, equalizer presets, sleep timer, and full playlist controls.
+> - **SGSS Voice Recorder** — Record crystal-clear audio privately on your device with live waveform/volume visualization, flexible audio formats, and one-tap home screen widgets.
+> - **SGSS File Manager** — Organize, analyze, compress, and lock files across internal storage, SD cards, and USB OTG drives with complete offline privacy.
+> - **SGSS Video Player** — Watch local and external-drive videos effortlessly with LibVLC decoding, touch gestures, subtitles, Picture-in-Picture, and zero internet permission.
 
 ---
 
