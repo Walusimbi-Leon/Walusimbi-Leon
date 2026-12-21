@@ -84,7 +84,7 @@ Alongside his Amazon and YouTube releases, Walusimbi Leon has authored a growing
 
 ## 📱 Android Apps
 
-All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built without tracking or bloat. Only these five fully built and released apps are listed here—download their APKs directly from GitHub Releases:
+All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built without tracking or bloat. Only these six fully built and released apps are listed here—download their APKs directly from GitHub Releases:
 
 | App | What It Does | Download & Releases |
 |:---|:---|:---|
@@ -93,6 +93,7 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 | **[SGSS File Manager](https://github.com/Walusimbi-Leon/SGSS-File-Manager)** | A fast, **free**, secure, and fully customizable offline Android file manager. Features quick folder navigation, search and sorting, file/folder compression and extraction, a built-in storage analysis tool, root/SD card/USB OTG support, a lightweight text/document editor, desktop shortcuts, and password/pattern/fingerprint locks for private files or the entire app. | [Download APK (9.51 MB)](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases/download/Version-2026.12.20/SGSS-File-Manager-Version-2026.12.20.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-File-Manager/releases) |
 | **[SGSS Video Player](https://github.com/Walusimbi-Leon/SGSS-Video-Player)** | A stripped-down, lightweight, **free**, **100% offline** Android & Chromebook video player powered by **LibVLC** with zero `INTERNET` permission. Plays MP4, MKV, AVI, MOV, FLV, WMV, WEBM, HEVC/H.265, AC3, and DTS locally or directly from SD cards, USB drives, and removable storage, with Videos/Folders/Drives views, auto-resume, swipe gestures (brightness, volume, seek), subtitle support (`.srt`/`.ass`/`.ssa`/`.vtt`), speed controls (`0.5x`–`2.0x`), and Picture-in-Picture. | [arm64-v8a (25.59 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-arm64-v8a.apk) · [armeabi-v7a (22.06 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-armeabi-v7a.apk) · [x86_64 (27.22 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases/download/Lite-Version-2026.12.21-v2.1.0/SGSS-Video-Player-Lite-Version-2026.12.21-x86_64.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Video-Player/releases) |
 | **[Audio Equalizer](https://github.com/Walusimbi-Leon/Audio-Equalizer)** | A **free**, open-source (GPL-3.0) system-wide Android parametric equalizer, multiband compressor, limiter, environmental reverb, virtual surround, and real-time audio visualizer built on Android's `DynamicsProcessing` and `Visualizer` APIs. Features draggable EQ nodes, AutoEQ & APO `.txt`/`.json` import/export, per-device and per-app presets with a Quick Settings tile, and optional LAN TV remote control. | [Download APK (9.88 MB)](https://github.com/Walusimbi-Leon/Audio-Equalizer/releases/download/Version-2026.12.21/Audio-Equalizer-Version-2026.12.21.apk) · [Releases](https://github.com/Walusimbi-Leon/Audio-Equalizer/releases) |
+| **[SGSS Calculator](https://github.com/Walusimbi-Leon/SGSS-Calculator)** | A **free**, open-source (GPL-3.0), ultra-lightweight Android calculator (Android 5.0+) with no unnecessary permissions. Includes Light, Dark, AMOLED, and Material You themes, a customizable scientific mode, swipe-to-delete calculation history, portrait and landscape support, a Quick Settings tile, and optional lock-screen access. | [Download APK (2.64 MB)](https://github.com/Walusimbi-Leon/SGSS-Calculator/releases/download/Version-2026.12.21/SGSS-Calculator-Version-2026.12.21.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Calculator/releases) |
 
 > **Direct App Highlights:**
 > - **Songs player** — Take your music library anywhere offline with zero ads, a smooth battery-friendly engine, equalizer presets, sleep timer, and full playlist controls.
@@ -100,6 +101,7 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 > - **SGSS File Manager** — Organize, analyze, compress, and lock files across internal storage, SD cards, and USB OTG drives with complete offline privacy.
 > - **SGSS Video Player** — Watch local and external-drive videos effortlessly with LibVLC decoding, touch gestures, subtitles, Picture-in-Picture, and zero internet permission.
 > - **Audio Equalizer** — Fine-tune device-wide audio with parametric EQ, multiband compression, limiter, reverb, AutoEQ presets, virtual surround, and real-time visual feedback.
+> - **SGSS Calculator** — Fast everyday and scientific math with AMOLED & Material You themes, swipe-to-delete history, Quick Settings tile, and zero bloat.
 
 ---
 
