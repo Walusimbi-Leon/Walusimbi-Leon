@@ -107,14 +107,16 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 
 ## 🪟 Windows Apps
 
-All SGSS Windows apps below are **completely free**, open-source, ad-free, and built without tracking or bloat. We currently have **1** fully built and live Windows application—download the installer directly from GitHub Releases:
+All SGSS Windows apps below are **completely free**, open-source, ad-free, and built without tracking or bloat. We currently have **2** fully built and live Windows applications—download their installers directly from GitHub Releases:
 
 | App | What It Does | Download & Releases |
 |:---|:---|:---|
 | **[SGSS Screen Capture](https://github.com/Walusimbi-Leon/SGSS-Screen-Capture)** | A powerful, **free**, open-source (GPL-3.0) Windows x64 screen capture, screen recording, image editing, and productivity suite built with .NET 11 and bundled FFmpeg. Supports fullscreen, window, monitor, region, scrolling, and auto capture; MP4/WebM/GIF recording; annotation and layer-based photo editing with watermarks and background remover; plus OCR, QR code scanner/generator, color picker, ruler, hash checker, video converter/trimmer, directory indexer, and customizable upload/after-capture workflows. | [Download Installer (162.25 MB)](https://github.com/Walusimbi-Leon/SGSS-Screen-Capture/releases/download/Version-2026.12.22/SGSS-Screen-Capture-Version-2026.12.22.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Screen-Capture/releases) |
+| **[SGSS Video Editor](https://github.com/Walusimbi-Leon/SGSS-Video-Editor)** | A fast, **free**, open-source (GPL-2.0) Windows x64 lossless video and audio editor built with Electron/TypeScript and bundled **FFmpeg & FFprobe** (`org.sgss.videoeditor`). Cut, trim, and merge common video/audio formats with zero re-encoding quality loss; add, remove, or reorder video, audio, subtitle, and attachment streams; batch-export segments with custom filename templates and chapter/EDL import/export; and capture high-resolution JPEG/PNG frame snapshots. | [Download Installer (191.08 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases/download/Version-2026.12.22/SGSS-Video-Editor-Version-2026.12.22.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases) |
 
 > **Direct App Highlights:**
 > - **SGSS Screen Capture** — Capture, record (with bundled FFmpeg), edit, annotate, and automate Windows screenshots and videos with OCR, QR tools, color picker, and zero ads or bloat.
+> - **SGSS Video Editor** — Cut, trim, merge, and manage video/audio/subtitle streams losslessly with bundled FFmpeg & FFprobe, batch export templates, EDL chapters, and frame snapshots.
 
 ---
 
