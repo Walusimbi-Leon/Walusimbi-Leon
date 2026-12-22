@@ -105,6 +105,19 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 
 ---
 
+## 🪟 Windows Apps
+
+All SGSS Windows apps below are **completely free**, open-source, ad-free, and built without tracking or bloat. We currently have **1** fully built and live Windows application—download the installer directly from GitHub Releases:
+
+| App | What It Does | Download & Releases |
+|:---|:---|:---|
+| **[SGSS Screen Capture](https://github.com/English-Hub1/SGSS-Screen-Capture)** | A powerful, **free**, open-source (GPL-3.0) Windows x64 screen capture, screen recording, image editing, and productivity suite built with .NET 11 and bundled FFmpeg. Supports fullscreen, window, monitor, region, scrolling, and auto capture; MP4/WebM/GIF recording; annotation and layer-based photo editing with watermarks and background remover; plus OCR, QR code scanner/generator, color picker, ruler, hash checker, video converter/trimmer, directory indexer, and customizable upload/after-capture workflows. | [Download Installer (162.25 MB)](https://github.com/English-Hub1/SGSS-Screen-Capture/releases/download/Version-2026.12.22/SGSS-Screen-Capture-Version-2026.12.22.exe) · [Releases](https://github.com/English-Hub1/SGSS-Screen-Capture/releases) |
+
+> **Direct App Highlights:**
+> - **SGSS Screen Capture** — Capture, record (with bundled FFmpeg), edit, annotate, and automate Windows screenshots and videos with OCR, QR tools, color picker, and zero ads or bloat.
+
+---
+
 ### 🏛 About Me & SGSS Org
 
 I am a systems architect, software engineer, and the **Founder & Chief Executive Officer of SGSS Org**. **SGSS Org** serves as the parent company and operational umbrella for our entire software ecosystem. We architect high-concurrency serverless microservices, viral Discord gaming bots, 24/7 web radio streaming networks, digital reading platforms, and financial checkout systems deployed across **3 enterprise Cloudflare accounts**.
