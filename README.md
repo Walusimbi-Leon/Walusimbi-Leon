@@ -107,7 +107,7 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 
 ## 🪟 Windows Apps
 
-All SGSS Windows apps below are **completely free**, open-source, ad-free, and built without tracking or bloat. We currently have **4** fully built and live Windows applications—download their installers directly from GitHub Releases:
+All SGSS Windows apps below are **completely free**, open-source, ad-free, and built without tracking or bloat. We currently have **5** fully built and live Windows applications—download their installers directly from GitHub Releases:
 
 | App | What It Does | Download & Releases |
 |:---|:---|:---|
@@ -115,12 +115,14 @@ All SGSS Windows apps below are **completely free**, open-source, ad-free, and b
 | **[SGSS Video Editor](https://github.com/Walusimbi-Leon/SGSS-Video-Editor)** | A fast, **free**, open-source (GPL-2.0) Windows x64 lossless video and audio editor built with Electron/TypeScript and bundled **FFmpeg & FFprobe** (`org.sgss.videoeditor`). Cut, trim, and merge common video/audio formats with zero re-encoding quality loss; add, remove, or reorder video, audio, subtitle, and attachment streams; batch-export segments with custom filename templates and chapter/EDL import/export; and capture high-resolution JPEG/PNG frame snapshots. | [Download Installer (191.08 MB)](https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases/download/Version-2026.12.22/SGSS-Video-Editor-Version-2026.12.22.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases) |
 | **[SGSS Media Player](https://github.com/Walusimbi-Leon/SGSS-Media-Player)** | A modern, fast, **free**, open-source (GPL-3.0) Windows x64 video and audio player powered by **LibVLC** with a Windows Fluent light/dark interface and zero telemetry. Supports wide format and codec playback, audio/video library browsing, playlists and play queue, audio visualizers, Picture-in-Picture, and subtitles—packaged in a signed Inno Setup installer. | [Download Installer (68.98 MB)](https://github.com/Walusimbi-Leon/SGSS-Media-Player/releases/download/Version-2026.12.23/SGSS-Media-Player-Version-2026.12.23.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Media-Player/releases) |
 | **[SGSS Dev Toolbox](https://github.com/Walusimbi-Leon/SGSS-Dev-Toolbox)** | An all-in-one, **free**, open-source (MIT) offline Swiss Army knife for developers on Windows x64 with bundled Monaco Editor. Includes converters (JSON↔YAML, Timestamp, Number Base, Cron), encoders/decoders (HTML, URL, Base64, JWT, GZip), formatters (JSON, SQL, XML), generators (Hash/Checksum, UUID, Lorem Ipsum, Password), text utilities (case converter, regex tester, diff comparer, Markdown preview, escaper), and graphic tools (color blindness simulator, image converter, PNG/JPEG compressor). | [Download Installer (58.90 MB)](https://github.com/Walusimbi-Leon/SGSS-Dev-Toolbox/releases/download/Version-2026.12.23/SGSS-Dev-Toolbox-Version-2026.12.23.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Dev-Toolbox/releases) |
+| **[SGSS Share App](https://github.com/Walusimbi-Leon/SGSS-Share-App)** | A fast, **free**, open-source (Apache-2.0) Windows x64 local file, folder, and message sharing app built with Flutter/Dart. Shares directly over Wi-Fi/LAN with end-to-end TLS encryption and zero cloud servers, accounts, analytics, or telemetry—featuring drag-and-drop and Send-To sharing, tray minimization, optional autostart, and Windows Explorer context menu integration. | [Download Installer (18.97 MB)](https://github.com/Walusimbi-Leon/SGSS-Share-App/releases/download/Version-2026.12.23/SGSS-Share-App-Version-2026.12.23.exe) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Share-App/releases) |
 
 > **Direct App Highlights:**
 > - **SGSS Screen Capture** — Capture, record (with bundled FFmpeg), edit, annotate, and automate Windows screenshots and videos with OCR, QR tools, color picker, and zero ads or bloat.
 > - **SGSS Video Editor** — Cut, trim, merge, and manage video/audio/subtitle streams losslessly with bundled FFmpeg & FFprobe, batch export templates, EDL chapters, and frame snapshots.
 > - **SGSS Media Player** — Play local video and audio with LibVLC decoding, Fluent light/dark themes, playlists, audio visualizers, Picture-in-Picture, subtitles, and zero telemetry.
 > - **SGSS Dev Toolbox** — Work offline with converters, encoders/decoders, JSON/SQL/XML formatters, regex & diff testers, Markdown preview, hash/UUID/password generators, and image utilities.
+> - **SGSS Share App** — Send files, folders, and messages directly over your local network with end-to-end TLS encryption, drag-and-drop sharing, Explorer integration, and zero cloud or tracking.
 
 ---
 
