@@ -84,7 +84,7 @@ Alongside his Amazon and YouTube releases, Walusimbi Leon has authored a growing
 
 ## 📱 Android Apps
 
-All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built without tracking or bloat. Only these seven fully built and released apps are listed here—download their APKs directly from GitHub Releases:
+All SGSS Android apps below are **completely free**, ad-free, privacy-first, and built without tracking or bloat. Only these eight fully built and released apps are listed here—download their APKs directly from GitHub Releases:
 
 | App | What It Does | Download & Releases |
 |:---|:---|:---|
@@ -95,6 +95,7 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 | **[Audio Equalizer](https://github.com/Walusimbi-Leon/Audio-Equalizer)** | A **free**, open-source (GPL-3.0) system-wide Android parametric equalizer, multiband compressor, limiter, environmental reverb, virtual surround, and real-time audio visualizer built on Android's `DynamicsProcessing` and `Visualizer` APIs. Features draggable EQ nodes, AutoEQ & APO `.txt`/`.json` import/export, per-device and per-app presets with a Quick Settings tile, and optional LAN TV remote control. | [Download APK (9.88 MB)](https://github.com/Walusimbi-Leon/Audio-Equalizer/releases/download/Version-2026.12.21/Audio-Equalizer-Version-2026.12.21.apk) · [Releases](https://github.com/Walusimbi-Leon/Audio-Equalizer/releases) |
 | **[SGSS Calculator](https://github.com/Walusimbi-Leon/SGSS-Calculator)** | A **free**, open-source (GPL-3.0), ultra-lightweight Android calculator (Android 5.0+) with no unnecessary permissions. Includes Light, Dark, AMOLED, and Material You themes, a customizable scientific mode, swipe-to-delete calculation history, portrait and landscape support, a Quick Settings tile, and optional lock-screen access. | [Download APK (2.64 MB)](https://github.com/Walusimbi-Leon/SGSS-Calculator/releases/download/Version-2026.12.21/SGSS-Calculator-Version-2026.12.21.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Calculator/releases) |
 | **[SGSS Share App](https://github.com/Walusimbi-Leon/SGSS-Share-App)** | A fast, **free**, open-source (Apache-2.0) Android local file, folder, and message sharing app (`org.sgss.shareapp`). Shares directly over Wi-Fi/LAN with end-to-end TLS encryption and zero cloud servers, accounts, analytics, or tracking—compatible across Android phones, tablets, Chromebooks, and Windows desktops running SGSS Share App. | [Download APK (124.29 MB)](https://github.com/Walusimbi-Leon/SGSS-Share-App/releases/download/Version-2026.12.23/SGSS-Share-App-Version-2026.12.23.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Share-App/releases) |
+| **[SGSS Image Studio](https://github.com/Walusimbi-Leon/SGSS-Image-Studio)** | An all-in-one, **free**, open-source (Apache-2.0) offline Material You Android image editing, conversion, filtering, OCR, collage, and PDF studio (`org.sgss.imagestudio`, Android 7.0+). Features batch resize and compression, 600+ filter chains, background removal, 16+ format conversions (JPEG, PNG, WebP, AVIF, HEIC/HEIF, JXL, JPEG 2000, TIFF, BMP, QOI, ICO, GIF, SVG, PSD, RAW), OCR text extraction, collages, EXIF inspection/stripping, and PDF creation. | [Download APK (231.41 MB)](https://github.com/Walusimbi-Leon/SGSS-Image-Studio/releases/download/Version-2026.12.24/SGSS-Image-Studio-Version-2026.12.24.apk) · [Releases](https://github.com/Walusimbi-Leon/SGSS-Image-Studio/releases) |
 
 > **Direct App Highlights:**
 > - **Songs player** — Take your music library anywhere offline with zero ads, a smooth battery-friendly engine, equalizer presets, sleep timer, and full playlist controls.
@@ -104,6 +105,7 @@ All SGSS Android apps below are **completely free**, ad-free, privacy-first, and
 > - **Audio Equalizer** — Fine-tune device-wide audio with parametric EQ, multiband compression, limiter, reverb, AutoEQ presets, virtual surround, and real-time visual feedback.
 > - **SGSS Calculator** — Fast everyday and scientific math with AMOLED & Material You themes, swipe-to-delete history, Quick Settings tile, and zero bloat.
 > - **SGSS Share App** — Send files, folders, and messages directly over Wi-Fi/LAN between Android devices, Chromebooks, and Windows desktops with end-to-end TLS encryption and zero cloud or tracking.
+> - **SGSS Image Studio** — Edit, batch-resize, compress, convert (16+ formats including AVIF, HEIC, JXL, PSD & RAW), apply 600+ filters, remove backgrounds, run OCR, build collages, strip EXIF, and assemble PDFs completely offline.
 
 ---
 
